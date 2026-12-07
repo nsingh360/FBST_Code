@@ -11,6 +11,6 @@ For beamspace applications use scripts in code/beam_space_applictions/
 
 Code for the paper "A Fast Beamspace Transformation for Conformal Arrays and Near-Field Signals" can be found in the folder Code/fbst_conformal_near_field
 
-Code for experiments related to conformal arrays can be found in the Code/fbst_conformal_near_field/conformal_FBST_code folder
+Code for experiments related to conformal arrays can be found in the folder Code/fbst_conformal_near_field/conformal_FBST_code 
 
 Code for experiments related to the near-field processing can be found in the folders Code/fbst_conformal_near_field/NearFieldFBST (for UPA) and Code/fbst_conformal_near_field/NearFieldFBST/ULA_near_field (for ULA)
